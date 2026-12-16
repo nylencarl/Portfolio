@@ -1,3 +1,20 @@
 # Portfolio site lives in its own git repo and is pushed to a separate remote.
 # Keep it out of this (Lektion1) repo so it doesn't show up as untracked.
 /cv sida/
+
+# Large archives / datasets — exceed GitHub's 100 MB file limit. Use Git LFS or
+# keep these out of the repo.
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+
+# Common large dataset / binary formats
+*.parquet
+*.h5
+*.hdf5
+*.sqlite
+*.db
+*.bak
