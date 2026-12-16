@@ -1,0 +1,3 @@
+[submodule "ossie-converters"]
+	path = ossie-converters
+	url = https://github.com/apache/ossie-converters.git
