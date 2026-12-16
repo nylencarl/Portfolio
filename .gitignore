@@ -1,0 +1,3 @@
+# Portfolio site lives in its own git repo and is pushed to a separate remote.
+# Keep it out of this (Lektion1) repo so it doesn't show up as untracked.
+/cv sida/
